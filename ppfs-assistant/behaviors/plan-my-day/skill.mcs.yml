@@ -1,0 +1,9 @@
+mcs.metadata:
+  componentName: plan-my-day
+  description: Builds a personal one-day plan for a Power Platform French Summit 2026 attendee. Use when the user asks to plan their day, build a schedule or agenda, or pick which sessions to attend on Tuesday December 8 or Wednesday December 9, 2026, based on their interests.
+  schemaName: yht_PPFSAssistant.skill.plan-my-day_Mv9
+  bundle: yht_PPFSAssistant.file.skillzip_JVMyt
+  manifestSchemaName: yht_PPFSAssistant.file.skillmd_uhz9r
+kind: InlineAgentSkill
+skillFolderName: plan-my-day
+authoringSource: Upload
