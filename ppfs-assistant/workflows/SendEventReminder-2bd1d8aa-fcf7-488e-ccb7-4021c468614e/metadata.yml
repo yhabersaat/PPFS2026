@@ -1,0 +1,32 @@
+﻿jsonFileName: workflows/SendEventReminder-2bd1d8aa-fcf7-488e-ccb7-4021c468614e/workflow.json
+workflowId: 2bd1d8aa-fcf7-488e-ccb7-4021c468614e
+name: Send Event Reminder
+type: 1
+description: 
+subprocess: false
+category: 5
+mode: 0
+scope: 4
+onDemand: false
+triggerOnCreate: false
+triggerOnDelete: false
+asyncAutodelete: false
+syncWorkflowLogOnFailure: false
+stateCode: 1
+statusCode: 2
+runAs: 1
+isTransacted: true
+introducedVersion: 1.0.0.0
+isCustomizable:
+  value: true
+  canBeChanged: true
+  managedPropertyLogicalName: iscustomizableanddeletable
+businessProcessType: 0
+isCustomProcessingStepAllowedForOtherPublishers:
+  value: true
+  canBeChanged: true
+  managedPropertyLogicalName: canbedeleted
+modernFlowType: 1
+primaryEntity: none
+connectionReferences:
+- cr887_contosoSupportAgent.shared_office365.shared-office365-66bde3b8-2ba1-4a78-a7b3-04ab67019f80

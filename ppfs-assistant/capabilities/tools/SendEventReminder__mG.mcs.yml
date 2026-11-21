@@ -1,0 +1,13 @@
+mcs.metadata:
+  componentName: Send Event Reminder
+  description: Sends a personalized email reminder to a selected attendee, with the event's name, date, time, location, and a link to the details, so they don't miss it.
+kind: WorkflowTool
+workflowId: 2bd1d8aa-fcf7-488e-ccb7-4021c468614e
+toolOutputs:
+  - name: text
+    displayName: Message
+
+connectionProperties:
+  $kind: ConnectionProperties
+  diagnostics:
+  mode: Invoker

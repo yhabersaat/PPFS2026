@@ -1,0 +1,3 @@
+connectionReferences:
+  - connectionReferenceLogicalName: cr887_contosoSupportAgent.shared_office365.shared-office365-66bde3b8-2ba1-4a78-a7b3-04ab67019f80
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_office365
